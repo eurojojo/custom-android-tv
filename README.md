@@ -5,6 +5,7 @@ Een eigen, rustig startscherm voor Android/Google TV, op boxen én op televisies
 | Apparaat | Map | Stand |
 |---|---|---|
 | Thomson 240G (Google TV, Android 14) | [`devices/thomson-240g`](devices/thomson-240g) | In gebruik |
+| Raspberry Pi 4B met Kodi (LibreELEC) | [`devices/raspberry-pi-4-kodi`](devices/raspberry-pi-4-kodi) | Notities (geluid) |
 
 ## Wat het oplevert (Thomson 240G)
 
