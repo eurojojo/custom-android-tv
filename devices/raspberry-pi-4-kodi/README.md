@@ -17,3 +17,15 @@ Zet in Kodi bij Instellingen, Systeem, Audio de optie **Doorvoer toestaan** uit 
 **Terugdraaien:** dezelfde optie weer aanzetten.
 
 Bij een nieuw geluidsprobleem op dit apparaat: controleer eerst of doorvoer nog uit staat.
+
+## LibreELEC-instellingen in het aan/uit-menu
+
+Toegevoegd op 2026-12-13. In de aangepaste bovenbalk van de skin (Arctic Fuse 3) staat geen tandwiel meer. De LibreELEC-instellingen zitten daarom in het menu achter de aan/uit-knop linksboven, als **LibreELEC-instellingen**. De gewone Kodi-instellingen zitten daar onder **Instellingen en meer**.
+
+Het menu is een eigen add-on, `script.uitmenu`. De regel staat in de lijst `KEUZES` in `/storage/.kodi/addons/script.uitmenu/default.py`:
+
+```python
+("LibreELEC-instellingen", "RunAddon(service.libreelec.settings)"),
+```
+
+**Terugdraaien:** die regel verwijderen. Herstarten is niet nodig.
